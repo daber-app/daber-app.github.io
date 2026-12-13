@@ -33,9 +33,24 @@ Les pop-ups se placent dans la liste `"messages": [ … ]`, séparées par des v
   "id": "bienvenue-1.1.1",
   "type": "update",
   "version": "1.1.1",
-  "title": { "fr": "Bienvenue dans la mise à jour 1.1.1 !", "he": "ברוכים הבאים לעדכון 1.1.1!" },
-  "body": { "fr": "Quoi de neuf ?\n\n• Première nouveauté\n• Deuxième nouveauté", "he": "מה חדש?\n\n• …\n• …" },
-  "button": { "fr": "C'est parti !", "he": "יאללה!" },
+  "title": {
+    "fr": "Bienvenue dans la mise à jour 1.1.1 !",
+    "he": "ברוכים הבאים לעדכון 1.1.1!",
+    "en": "Welcome to version 1.1.1!",
+    "ru": "Добро пожаловать в версию 1.1.1!"
+  },
+  "body": {
+    "fr": "Quoi de neuf ?\n\n• Première nouveauté\n• Deuxième nouveauté",
+    "he": "מה חדש?\n\n• …\n• …",
+    "en": "What's new?\n\n• First feature\n• Second feature",
+    "ru": "Что нового?\n\n• …\n• …"
+  },
+  "button": {
+    "fr": "C'est parti !",
+    "he": "יאללה!",
+    "en": "Let's go!",
+    "ru": "Поехали!"
+  },
   "icon": "sparkles"
 }
 ```
@@ -49,9 +64,24 @@ Les pop-ups se placent dans la liste `"messages": [ … ]`, séparées par des v
 ```json
 {
   "id": "promo-hanoucca-2026",
-  "title": { "fr": "Joyeux Hanoucca !", "he": "חג חנוכה שמח!" },
-  "body": { "fr": "Profite de l'hiver pour avancer.", "he": "…" },
-  "button": { "fr": "Découvrir Premium", "he": "לגלות את פרימיום" },
+  "title": {
+    "fr": "Joyeux Hanoucca !",
+    "he": "חג חנוכה שמח!",
+    "en": "Happy Hanukkah!",
+    "ru": "Счастливой Хануки!"
+  },
+  "body": {
+    "fr": "Profite de l'hiver pour avancer.",
+    "he": "…",
+    "en": "Make the most of winter to keep learning.",
+    "ru": "…"
+  },
+  "button": {
+    "fr": "Découvrir Premium",
+    "he": "לגלות את פרימיום",
+    "en": "Discover Premium",
+    "ru": "Открыть Premium"
+  },
   "icon": "gift.fill",
   "action": "premium",
   "start": "2026-12-04",
@@ -64,9 +94,9 @@ Les pop-ups se placent dans la liste `"messages": [ … ]`, séparées par des v
 | Champ | Obligatoire | Rôle |
 |---|---|---|
 | `id` | oui | Nom unique, sans espace. L'app se souvient de ce qu'elle a déjà montré grâce à lui. **Change l'`id`** pour remontrer une pop-up déjà vue. |
-| `title`, `body` | au moins l'un des deux | Texte en français (`fr`) et en hébreu (`he`). Dans le texte, `\n` passe à la ligne, et une ligne qui commence par `• ` s'affiche en liste. |
-| `button` | non | Texte du bouton. « OK » par défaut. |
-| `icon` | non | Icône : `sparkles`, `gift.fill`, `star.fill`, `bell.fill`, `book.fill`, `heart.fill`, `megaphone.fill`, `flame.fill`, `crown.fill`, `calendar`. ✨ par défaut. |
+| `title`, `body` | au moins l'un des deux | Texte en français (`fr`), hébreu (`he`), anglais (`en`) et russe (`ru`). Dans le texte, `\n` passe à la ligne, et une ligne qui commence par `• ` s'affiche en liste. |
+| `button` | non | Texte du bouton (mêmes clés de langue `fr`, `he`, `en`, `ru`). « OK » par défaut. |
+| `icon` | non | Icône : `sparkles`, `gift.fill`, `star.fill`, `bell.fill`, `book.fill`, `heart.fill`, `megaphone.fill`, `flame.fill`, `crown.fill`, `calendar`, `target`. ✨ par défaut. |
 | `action` | non | Ce que fait le bouton : `premium` (écran Premium, seulement pour les non-abonnés), `placement` (ouvre le test de niveau), `tab:today`, `tab:review`, `tab:grammar`, `tab:texts`, `tab:explorer`, ou un lien `https://…`. Sans action, le bouton ferme la pop-up. |
 | `start`, `end` | non | Période d'affichage. Accepte un jour (`"2026-12-04"`) ou une heure précise (`"2026-12-04T18:00:00+02:00"`). Pour un jour seul, `start` commence à 0 h et `end` finit à 23 h 59, heure du téléphone. **Une date mal écrite fait ignorer la pop-up.** |
 | `repeat` | non | `once` : une seule fois (par défaut). `daily` : une fois par jour. `weekly` : une fois par semaine. `always` : à chaque ouverture. |
@@ -82,7 +112,7 @@ Les pop-ups n'apparaissent jamais pendant l'onboarding ou le tutoriel, ni par-de
 Dès que l'App Store (ou Google Play) propose une version plus récente que celle installée, l'app affiche « Faire la mise à jour ». Cet écran ne se ferme pas tant que la mise à jour n'est pas faite.
 
 Le bloc `update` du fichier sert de télécommande :
-- `"force": false` **désactive le blocage**. C'est l'issue de secours si Apple annonce une version avant qu'elle soit téléchargeable partout. Remets `true` ensuite.
+- `"force": false` **désactive le blocage**. C'est l'issue de secours si Apple ou Google Play annonce une version avant qu'elle soit téléchargeable partout (ou pendant un déploiement progressif). Remets `true` ensuite.
 - `"minimumVersion": { "ios": "1.2", "android": "1.2" }` bloque les versions inférieures, même si `force` vaut `false`. Mets `null` pour ne rien exiger.
 
-Apple met jusqu'à 24 h à diffuser la nouvelle version partout. Le blocage peut donc démarrer quelques heures après la mise en ligne.
+Apple et Google Play peuvent mettre jusqu'à 24 h à diffuser une nouvelle version partout (et davantage sur Google Play en cas de déploiement progressif / *staged rollout*). Le blocage peut donc démarrer de manière échelonnée après la mise en ligne.
