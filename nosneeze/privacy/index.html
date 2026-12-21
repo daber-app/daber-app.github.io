@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NoSneeze — Privacy Policy / Politique de confidentialité</title>
+<meta name="robots" content="index,follow">
+<style>
+:root { color-scheme: light dark; --fg:#1d1d1f; --bg:#fff; --muted:#6e6e73; --line:#d2d2d7; --accent:#0066cc; --code:#f5f5f7; }
+@media (prefers-color-scheme: dark) { :root { --fg:#f5f5f7; --bg:#161618; --muted:#a1a1a6; --line:#3a3a3c; --accent:#4da3ff; --code:#2a2a2d; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width:46rem; margin:0 auto; padding:1.5rem 1.25rem 4rem; }
+nav { display:flex; flex-wrap:wrap; gap:.6rem; margin-bottom:1.25rem; font-size:.92rem; }
+nav a { padding:.25rem .75rem; border:1px solid var(--line); border-radius:999px; text-decoration:none; }
+h1 { font-size:1.85rem; line-height:1.2; margin:1.25rem 0 .5rem; }
+h2 { font-size:1.2rem; margin:1.75rem 0 .5rem; padding-top:.5rem; border-top:1px solid var(--line); }
+h3 { font-size:1.02rem; margin:1.15rem 0 .25rem; }
+a { color:var(--accent); }
+code { background:var(--code); padding:.1rem .35rem; border-radius:.3rem; font-size:.9em; }
+em { color:var(--muted); }
+section + section { margin-top:3.5rem; padding-top:1rem; border-top:3px solid var(--line); }
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Language">
+  <a href="#en" hreflang="en">English</a>
+  <a href="#fr" hreflang="fr">Français</a>
+  <a href="#es" hreflang="es">Español</a>
+  <a href="#de" hreflang="de">Deutsch</a>
+  <a href="#it" hreflang="it">Italiano</a>
+  <a href="../support/">Support</a>
+  <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Terms (Apple EULA)</a>
+</nav>
+
+<section id="en" lang="en">
+<h1>Privacy Policy — NoSneeze</h1>
+<p><em>Last updated: December 21, 2026.</em></p>
+<h2>In brief</h2>
+<ul>
+  <li><strong>No account, no ads, no tracking, no analytics SDK.</strong> The developer operates no backend server and does not collect or sell your personal data.</li>
+  <li><strong>Health, allergy profile, symptoms, OCR scans and home sensors stay 100% on your device.</strong></li>
+  <li><strong>Only approximate coordinates (~1 km)</strong> are sent to weather/air-quality endpoints to fetch local forecasts — never linked to your identity.</li>
+</ul>
+<h2>1. Data Controller</h2>
+<p><strong>Samuel Binisti</strong> — contact: <a href="mailto:samuel.binisti@gmail.com?subject=NoSneeze%20Privacy">samuel.binisti@gmail.com</a>.</p>
+<h2>2. Data Stored Locally on Your Device</h2>
+<ul>
+  <li><strong>Allergy profile &amp; 0–5 scores, symptoms journal, routines, treatments, home audits, Allergy Card, PDF reports</strong>: stored locally on your iPhone/iPad (SwiftData &amp; UserDefaults) and never uploaded to developer servers.</li>
+  <li><strong>Allergy report photo scan (OCR)</strong>: processed 100% on-device using Apple Vision. Selected images are never transmitted to any external server.</li>
+  <li><strong>Apple Home (HomeKit / Matter)</strong>: air quality sensor readings (humidity, temperature, PM2.5, CO₂) are read locally on your device.</li>
+  <li><strong>Apple Health (HealthKit)</strong>: optional, read-only access to sleep analysis, overnight respiratory rate and Peak Expiratory Flow. Health data stays 100% on-device, is never shared with third parties, never used for advertising or tracking, and never sold.</li>
+  <li><strong>Widgets &amp; Live Activities</strong>: a lightweight local summary is shared solely between the app and its widgets via the device-local App Group (<code>group.com.samuel.nosneeze</code>).</li>
+  <li><strong>Optional API tokens</strong> (Home Assistant / Google Pollen): stored encrypted in the iOS Keychain on your device only.</li>
+</ul>
+<h2>3. External Network Services</h2>
+<ul>
+  <li><strong>Open-Meteo (Weather, Air Quality, European CAMS Pollen &amp; City Geocoding)</strong>: receives only approximate coordinates rounded to ~1 km (2 decimal places) or the city name you search, to return local weather, air quality and European pollen data. Not linked to your identity, not used for tracking.</li>
+  <li><strong>Apple Geocoding (CoreLocation)</strong>: converts your approximate location into a city/region name using Apple’s native framework.</li>
+  <li><strong>Optional Google Pollen API</strong>: contacted only if you voluntarily enter your own Google Pollen API key in Settings.</li>
+  <li><strong>Optional Home Assistant</strong>: connects only to the local network address you manually configure.</li>
+  <li><strong>Apple App Store (StoreKit 2)</strong>: <em>NoSneeze+</em> subscriptions and lifetime purchases are processed exclusively by Apple under <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple’s Privacy Policy</a>.</li>
+</ul>
+<h2>4. Deleting Your Data</h2>
+<p>You can erase all app data at any time in <strong>Settings ▸ Reset app</strong> or by uninstalling NoSneeze. System permissions (Location, Notifications, HomeKit, Health) can be revoked anytime in iOS Settings.</p>
+<h2>5. Medical Disclaimer</h2>
+<p>NoSneeze is an informational and environmental prevention companion, not a medical device. It does not provide medical diagnoses or treatments and never replaces a qualified physician, allergist, or emergency medical services (911 / 112).</p>
+</section>
+
+<section id="fr" lang="fr">
+<h1>Politique de confidentialité — NoSneeze</h1>
+<p><em>Dernière mise à jour : 21 décembre 2026.</em></p>
+<h2>En bref</h2>
+<ul>
+  <li><strong>Aucun compte, aucune publicité, aucun suivi publicitaire, aucun SDK d’analytics.</strong> L’éditeur n’exploite aucun serveur et ne collecte ni ne vend tes données.</li>
+  <li><strong>Profil allergique, journal de symptômes, scan OCR, Apple Santé et capteurs Apple Maison restent 100 % sur ton appareil.</strong></li>
+  <li><strong>Seules des coordonnées approximatives (~1 km)</strong> sont transmises aux services météo/qualité de l’air pour récupérer les prévisions locales, sans jamais être liées à ton identité.</li>
+</ul>
+<h2>1. Responsable</h2>
+<p><strong>Samuel Binisti</strong> — contact : <a href="mailto:samuel.binisti@gmail.com?subject=NoSneeze%20Confidentialit%C3%A9">samuel.binisti@gmail.com</a>.</p>
+<h2>2. Données traitées exclusivement sur ton appareil</h2>
+<ul>
+  <li><strong>Profil allergique (scores 0–5), symptômes, routines, traitements, audits maison, Carte d’Allergies et dossiers PDF</strong> : stockés localement sur ton iPhone/iPad (SwiftData &amp; UserDefaults), jamais envoyés à l’éditeur.</li>
+  <li><strong>Scan OCR du bilan allergologique</strong> : analysé 100 % en local via Apple Vision ; aucune image ne quitte ton appareil.</li>
+  <li><strong>Apple Maison (HomeKit / Matter)</strong> : lecture locale de tes capteurs de qualité d’air (humidité, température, PM2.5, CO₂).</li>
+  <li><strong>Apple Santé (HealthKit)</strong> : accès facultatif en lecture seule (sommeil, fréquence respiratoire nocturne, débit expiratoire de pointe). Données 100 % locales, jamais transmises à des tiers, jamais utilisées à des fins publicitaires ou de suivi.</li>
+  <li><strong>Widgets &amp; Activités en direct</strong> : partage strictement local via l’App Group de l’appareil (<code>group.com.samuel.nosneeze</code>).</li>
+  <li><strong>Jetons optionnels</strong> (Home Assistant / Google Pollen) : stockés de manière chiffrée dans le Trousseau iOS (Keychain).</li>
+</ul>
+<h2>3. Services réseau externes</h2>
+<ul>
+  <li><strong>Open-Meteo (Météo, Qualité de l’air, Pollens CAMS Europe &amp; recherche de villes)</strong> : reçoit uniquement des coordonnées arrondies à ~1 km (2 décimales) ou le nom de ville recherché. Aucun identifiant personnel, aucun suivi.</li>
+  <li><strong>Géocodage natif Apple (CoreLocation)</strong> : détermine le nom de la ville/région depuis la position approximative.</li>
+  <li><strong>Google Pollen API (optionnel)</strong> : contacté uniquement si tu renseignes volontairement ta propre clé API dans les Réglages.</li>
+  <li><strong>Home Assistant (optionnel)</strong> : communique uniquement avec le serveur réseau local que tu configures toi-même.</li>
+  <li><strong>Apple App Store (StoreKit 2)</strong> : les achats et abonnements <em>NoSneeze+</em> sont gérés exclusivement par Apple selon sa <a href="https://www.apple.com/legal/privacy/" rel="noopener">politique de confidentialité</a>.</li>
+</ul>
+<h2>4. Suppression des données</h2>
+<p>Tu peux tout effacer à tout moment dans <strong>Réglages ▸ Réinitialiser l’app</strong> ou en désinstallant NoSneeze. Les autorisations iOS (Localisation, Notifications, Maison, Santé) sont révocables dans les Réglages iOS.</p>
+<h2>5. Avertissement médical</h2>
+<p>NoSneeze est un compagnon d’information et de prévention environnementale, et non un dispositif médical. Il ne remplace pas l’avis d’un médecin ou d’un allergologue ni les secours d’urgence (15 / 112).</p>
+</section>
+
+<section id="es" lang="es">
+<h1>Política de privacidad — NoSneeze</h1>
+<p><em>Última actualización: 21 de diciembre de 2026.</em></p>
+<p><strong>NoSneeze</strong> no requiere cuenta, no muestra anuncios ni usa rastreadores. Tu perfil de alergias, síntomas, escaneo OCR (Apple Vision), sensores Apple Home y datos de Salud de Apple (solo lectura) permanecen <strong>100 % en tu dispositivo</strong>. Solo se envían coordenadas aproximadas (~1 km) a Open-Meteo para obtener el tiempo, la calidad del aire y el polen europeo (CAMS), sin vincularlas a tu identidad. Contacto: <a href="mailto:samuel.binisti@gmail.com?subject=NoSneeze%20Privacy">samuel.binisti@gmail.com</a>. NoSneeze no es un dispositivo médico ni sustituye a un profesional sanitario o a urgencias (112 / 911).</p>
+</section>
+
+<section id="de" lang="de">
+<h1>Datenschutzerklärung — NoSneeze</h1>
+<p><em>Stand: 21. Dezember 2026.</em></p>
+<p><strong>NoSneeze</strong> benötigt kein Konto, enthält keine Werbung und kein Tracking. Dein Allergieprofil, Symptome, OCR-Scans (Apple Vision), Apple-Home-Sensoren und Apple-Health-Daten (nur Lesen) bleiben <strong>100 % lokal auf deinem Gerät</strong>. Nur ungefähre Koordinaten (~1 km) werden an Open-Meteo für lokale Wetter-, Luftqualitäts- und europäische CAMS-Pollendaten übermittelt — ohne Personenbezug. Kontakt: <a href="mailto:samuel.binisti@gmail.com?subject=NoSneeze%20Privacy">samuel.binisti@gmail.com</a>. NoSneeze ist kein Medizinprodukt und ersetzt keine ärztliche Diagnose oder den Notruf (112).</p>
+</section>
+
+<section id="it" lang="it">
+<h1>Informativa sulla privacy — NoSneeze</h1>
+<p><em>Ultimo aggiornamento: 21 dicembre 2026.</em></p>
+<p><strong>NoSneeze</strong> non richiede alcun account, non contiene pubblicità né tracciamento. Il profilo allergico, i sintomi, la scansione OCR (Apple Vision), i sensori Apple Casa e i dati di Salute di Apple (sola lettura) restano <strong>100 % sul dispositivo</strong>. Solo coordinate approssimative (~1 km) vengono inviate a Open-Meteo per meteo, qualità dell’aria e pollini europei (CAMS), senza collegamento alla tua identità. Contatto: <a href="mailto:samuel.binisti@gmail.com?subject=NoSneeze%20Privacy">samuel.binisti@gmail.com</a>. NoSneeze non è un dispositivo medico e non sostituisce un medico, un allergologo né i soccorsi di emergenza (112).</p>
+</section>
+</main>
+</body>
+</html>
