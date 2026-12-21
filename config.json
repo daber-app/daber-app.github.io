@@ -8,6 +8,57 @@
   },
   "messages": [
     {
+      "id": "bienvenue-1.2.4",
+      "type": "update",
+      "version": "1.2.4",
+      "title": {
+        "fr": "Nouveautés de Daber 1.2.4 ⚡",
+        "he": "חדש ב-Daber 1.2.4 ⚡",
+        "en": "What's new in Daber 1.2.4 ⚡",
+        "ru": "Новое в Daber 1.2.4 ⚡"
+      },
+      "body": {
+        "fr": "Apprends et défie tes amis encore plus facilement :\n\n• Envoie un défi hébreu en 5 mots à n'importe quel ami — jouable sans installer l'app\n• Partage ta carte de score de duel, ton bilan hebdo et ton certificat Mivchan\n• Nouveaux raccourcis Siri (« Mot du jour », « Mode mains-libres », « Défi quotidien ») et recherche Spotlight",
+        "he": "לומדים ומאתגרים חברים בקלות עוד יותר:\n\n• שלחו אתגר עברית של 5 מילים לכל חבר — ישירות בדפדפן בלי להתקין את האפליקציה\n• שתפו כרטיס תוצאה של דו-קרב, סיכום שבועי ותעודת מבחן\n• קיצורי דרך חדשים ל-Siri וחיפוש ישיר מ-Spotlight",
+        "en": "Learn and challenge friends even more easily:\n\n• Send a 5-word Hebrew express duel to any friend — playable right in the browser without installing the app\n• Share visual duel scorecards, weekly stat cards, and Mivchan certificates\n• New Siri Shortcuts (Word of the Day, Hands-Free Mode, Daily Challenge) & Spotlight search",
+        "ru": "Учи иврит и бросай вызов друзьям ещё проще:\n\n• Отправляй экспресс-дуэль из 5 слов любому другу — играть можно прямо в браузере без установки приложения\n• Делись карточками счёта дуэли, недельными итогами и сертификатом Мивхан\n• Новые команды Siri и быстрый поиск через Spotlight"
+      },
+      "button": {
+        "fr": "Lancer un défi",
+        "he": "לאתגר חבר",
+        "en": "Start a duel",
+        "ru": "Начать дуэль"
+      },
+      "icon": "sparkles",
+      "action": "tab:review"
+    },
+    {
+      "id": "duels-defi-dec2026",
+      "title": {
+        "fr": "Nouveau : Duels 1v1 & Défi quotidien ⚡",
+        "he": "חדש: דו-קרב 1 על 1 ואתגר יומי ⚡",
+        "en": "New: 1v1 Duels & Daily Challenge ⚡",
+        "ru": "Новое: Дуэли 1 на 1 и Ежедневный вызов ⚡"
+      },
+      "body": {
+        "fr": "Teste ton hébreu face à tes amis !\n\n• Duels en direct 1v1 : 15 mots en simultané, le plus rapide marque le point\n• Répondre à un défi reçu est toujours gratuit\n• Révise chaque jour avec le Défi quotidien et le mode mains-libres",
+        "he": "בדקו את העברית שלכם מול חברים!\n\n• דו-קרב חי 1 על 1: 15 מילים במקביל, המהיר ביותר זוכה בנקודה\n• להיענות לאתגר שהתקבל תמיד בחינם\n• תרגלו כל יום עם האתגר היומי ומצב ללא ידיים",
+        "en": "Put your Hebrew to the test with friends!\n\n• Live 1v1 Duels: 15 words head-to-head, fastest right answer scores\n• Accepting a challenge is always free\n• Stay sharp every day with the Daily Challenge and Hands-Free audio mode",
+        "ru": "Проверь свой иврит в игре с друзьями!\n\n• Живые дуэли 1 на 1: 15 слов одновременно, очко получает самый быстрый\n• Принимать вызовы от друзей всегда бесплатно\n• Занимайся каждый день с Ежедневным вызовом и режимом без рук"
+      },
+      "button": {
+        "fr": "Découvrir dans Révision",
+        "he": "לפתוח בתרגול",
+        "en": "Open Review",
+        "ru": "Открыть Повторение"
+      },
+      "icon": "flame.fill",
+      "action": "tab:review",
+      "repeat": "once",
+      "audience": "all",
+      "minVersion": "1.2.0"
+    },
+    {
       "id": "bienvenue-1.1.1",
       "type": "update",
       "version": "1.1.1",
