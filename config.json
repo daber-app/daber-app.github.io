@@ -8,6 +8,31 @@
   },
   "messages": [
     {
+      "id": "bienvenue-1.2.6",
+      "type": "update",
+      "version": "1.2.6",
+      "title": {
+        "fr": "Nouveautés de Daber 1.2.6 ✨",
+        "he": "חדש ב-Daber 1.2.6 ✨",
+        "en": "What's new in Daber 1.2.6 ✨",
+        "ru": "Новое в Daber 1.2.6 ✨"
+      },
+      "body": {
+        "fr": "Ta banque d'hébreu passe à 7 654 mots et tes révisions gagnent en clarté :\n\n• 7 654 mots audio, 1 262 verbes et 1 064 racines + section « Mes mots » personnalisée\n• Révisions espacées plus fluides (badges de prochaine révision, priorité Acquis, mode silencieux en 1 tap)\n• Nouvel écran Explorer par niveau (א ב ג ד) et ordre aléatoire en Mains-libres",
+        "he": "מאגר העברית גדל ל-7,654 מילים והחזרות ברורות וחלקות יותר:\n\n• 7,654 מילים באודיו, 1,262 פעלים ו-1,064 שורשים + מדור «המילים שלי»\n• חזרה מרווחת שקופה יותר (תגיות מועד חזרה, עדיפות למילים שנלמדו ומצב שקט בלחיצה)\n• מסך חדש לפי רמות א ב ג ד וסדר אקראי במצב ללא ידיים",
+        "en": "Your Hebrew bank expands to 7,654 words with smoother, smarter reviews:\n\n• 7,654 audio words, 1,262 verbs & 1,064 roots + personal “My Words” lists\n• Clearer spaced reviews (next-review badges, Mastered priority & 1-tap Quiet Mode)\n• New Explore by Level (א ב ג ד) view and Shuffle mode in Hands-Free",
+        "ru": "База иврита выросла до 7 654 слов, а повторения стали ещё удобнее:\n\n• 7 654 слова с озвучкой, 1 262 глагола и 1 064 корня + раздел «Мои слова»\n• Улучшенное интервальное повторение (метки следующей даты и тихий режим в 1 касание)\n• Новый просмотр по уровням א ב ג ד и случайный порядок в режиме «Без рук»"
+      },
+      "button": {
+        "fr": "Découvrir",
+        "he": "לגלות",
+        "en": "Explore",
+        "ru": "Открыть"
+      },
+      "icon": "sparkles",
+      "action": "tab:today"
+    },
+    {
       "id": "bienvenue-1.2.4",
       "type": "update",
       "version": "1.2.4",
